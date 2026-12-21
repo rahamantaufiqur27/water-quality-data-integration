@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+
+# pipeline outputs: regenerated on every run
+/data/
+/output/
+*.duckdb
+*.duckdb.wal
