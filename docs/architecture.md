@@ -65,7 +65,8 @@ Interior gaps are filled by one of two methods, by length:
 | Gap length | Method | Label |
 |---|---|---|
 | up to 6 h | linear interpolation | `linear` |
-| 6 to 48 h | interpolation of the record with its hour-of-day pattern removed, pattern added back | `profile` |
+| 6 to 48 h, parameters with a daily cycle | interpolation of the record with its hour-of-day pattern removed, pattern added back | `profile` |
+| 6 to 48 h, other parameters | linear interpolation | `linear` |
 | over 48 h, or at either end of the record | not filled | `none` |
 
 `value_observed` always holds the measurement and `value_filled` the series

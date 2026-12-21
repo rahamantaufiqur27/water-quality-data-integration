@@ -30,7 +30,7 @@ Design notes are in [docs/architecture.md](docs/architecture.md).
 
 ```bash
 pip install -e ".[dev]"
-pytest                                   # 13 offline tests, no network needed
+pytest                                   # 14 offline tests, no network needed
 
 wqdi run --state TX --days 10            # live pull, builds warehouse.duckdb and output/
 wqdi rebuild                             # recompute everything from stored raw data
@@ -147,6 +147,12 @@ monitoring architecture described in:
 > Rahaman, T. (2025). Smart Environmental Monitoring Systems for Air and Water
 > Quality Management. *American Journal of Advanced Technology and Engineering
 > Solutions*, 1(01), 1–19.
+
+## More
+
+- [Methods note](docs/METHODS.md)
+- [Runnable example](examples/quickstart.py)
+- [Changelog](CHANGELOG.md)
 
 ## License
 
